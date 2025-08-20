@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for active NavLink */
+.nav-link-active {
+  @apply text-accent font-semibold border-b-2 border-accent;
+}
+
+/* Base styles for body to ensure full height and font */
+body {
+  font-family: 'Inter', sans-serif;
+  @apply text-dark bg-primary;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}

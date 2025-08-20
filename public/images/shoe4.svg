@@ -1,0 +1,8 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" fill="#F0F0F0"/>
+<path d="M25 130L55 80L165 80L185 130L25 130Z" fill="#007bff"/>
+<path d="M55 80L85 30L115 80L55 80Z" fill="#007bff"/>
+<circle cx="40" cy="120" r="10" fill="#FFFFFF"/>
+<circle cx="170" cy="120" r="10" fill="#FFFFFF"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="20" fill="#333">Shoe 4</text>
+</svg>

@@ -1,0 +1,9 @@
+// public/images/shoe5.svg
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" fill="#F0F0F0"/>
+<path d="M35 155L65 105L175 105L195 155L35 155Z" fill="#007bff"/>
+<path d="M65 105L95 55L125 105L65 105Z" fill="#007bff"/>
+<circle cx="50" cy="145" r="10" fill="#FFFFFF"/>
+<circle cx="180" cy="145" r="10" fill="#FFFFFF"/>
+<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="20" fill="#333">Shoe 5</text>
+</svg>
